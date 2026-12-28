@@ -1,0 +1,19 @@
+.contact {
+  padding: 6rem 1.5rem;
+  background: #14213d;
+  color: #f4efe6;
+  text-align: center;
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+.contact__title {
+  margin: 0 0 1rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+}
+
+.contact__text { margin: 0 0 2rem; font-size: 1.25rem; }
+.contact__email { display: inline-block; padding: .75rem 2rem; border-radius: 999px; background: #b4441c; color: #fff; font-weight: 700; text-decoration: none; }
+.contact__links { display: flex; justify-content: center; gap: 1.5rem; margin: 2.5rem 0 0; padding: 0; list-style: none; }
+.contact__links a { color: inherit; font-weight: 600; }
+.contact a:focus-visible { outline: 3px solid #f4efe6; outline-offset: 3px; }

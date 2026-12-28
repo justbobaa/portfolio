@@ -1,0 +1,25 @@
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6vw;
+  padding: 6rem 6vw;
+  background: #14213d;
+  color: #f4efe6;
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+.about__title {
+  margin: 0 0 1.5rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+}
+
+.about__text { max-width: 36rem; font-size: 1.25rem; line-height: 1.8; }
+.about__group { margin: 1.5rem 0 .75rem; font-size: 1.1rem; }
+
+.about__list { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+.about__list li { padding: .5rem 1.25rem; border-radius: 999px; background: #f4efe6; color: #14213d; font-weight: 600; }
+
+@media (max-width: 800px) {
+  .about { grid-template-columns: 1fr; padding: 4rem 1.5rem; }
+}
