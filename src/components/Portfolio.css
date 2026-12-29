@@ -13,7 +13,7 @@
 
 .portfolio__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
   gap: 2rem;
   margin: 0;
   padding: 0;
@@ -41,4 +41,13 @@
 
 @media (max-width: 800px) {
   .portfolio { padding: 4rem 1.5rem; }
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid #e3e0d8;
+  border-radius: .5rem;
 }

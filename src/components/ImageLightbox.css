@@ -1,0 +1,36 @@
+.lightbox__trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: .5rem;
+  background: none;
+  cursor: zoom-in;
+}
+.lightbox__trigger:focus-visible,
+.lightbox__close:focus-visible { outline: 3px solid #b4441c; outline-offset: 3px; }
+
+.lightbox {
+  width: min(95vw, 1200px);
+  max-height: 95vh;
+  padding: 0;
+  border: 0;
+  border-radius: .75rem;
+  background: #fff;
+  overflow: auto;
+}
+.lightbox::backdrop { background: rgba(20, 33, 61, 0.85); }
+.lightbox__image { display: block; width: 100%; height: auto; }
+.lightbox__close {
+  position: absolute;
+  top: .75rem;
+  right: .75rem;
+  padding: .5rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: #14213d;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}

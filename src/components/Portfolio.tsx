@@ -1,17 +1,27 @@
 import "./Portfolio.css";
+import ImageLightbox from "./ImageLightbox";
 
 type Project = {
   title: string;
   description: string;
   tags: string[];
-  status?: string; // remove once the project is finished
-  code?: string; // GitHub URL
-  demo?: string; // live URL
+  status?: string; 
+  code?: string; 
+  demo?: string; 
+  image?: string; 
 };
 
-// Add finished projects here, for example:
-// { title: "My app", description: "What it does.", tags: ["React"], code: "https://github.com/...", demo: "https://..." }
-const projects: Project[] = [];
+const projects: Project[] = [
+  {
+    title: "Mini marketplace",
+    description:
+      "A micro-frontend dashboard where Products and Orders load as separate apps. If one fails, the rest keeps working and offers a retry.",
+    tags: ["React", "TypeScript", "Module Federation", "Vite"],
+    code: "https://github.com/justbobaa/mini-marketplace",
+    demo: "https://mini-marketplace-gamma.vercel.app",
+    image: "/marketplace.png",
+  },
+];
 
 export default function Portfolio() {
   return (
@@ -23,6 +33,9 @@ export default function Portfolio() {
       <ul className="portfolio__grid">
         {projects.map((project) => (
           <li className="card" key={project.title}>
+            {project.image && (
+              <ImageLightbox src={project.image} alt={`Screenshot of ${project.title}`} />
+            )}
             {project.status && <span className="card__status">{project.status}</span>}
             <h3 className="card__title">{project.title}</h3>
             <p className="card__text">{project.description}</p>
