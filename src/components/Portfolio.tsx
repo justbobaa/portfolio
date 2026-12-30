@@ -21,6 +21,14 @@ const projects: Project[] = [
     demo: "https://mini-marketplace-gamma.vercel.app",
     image: "/marketplace.png",
   },
+  {
+  title: "Coinpulse",
+  description: "A live crypto tracker with USD and Naira prices, sparklines and a detail chart. Built to handle a rate-limited public API: caching, retries, cancelled requests and a cooldown when the limit is hit.",
+  tags: ["React", "TypeScript", "Tailwind CSS", "REST API"],
+  code: "https://github.com/justbobaa/coinpulse",
+  demo: "https://coinpulse-alpha.vercel.app",
+  image: "/coinpulse.png",
+},
 ];
 
 export default function Portfolio() {
