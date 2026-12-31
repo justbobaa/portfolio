@@ -3,7 +3,7 @@ import "./Hero.css";
 const profile = {
   name: "Owoeye Bobatife",
   role: "Frontend Developer",
-  pitch: "I build admin apps and micro-frontends.",
+  pitch: "I build scalable admin applications and micro-frontends with React, Vue, TypeScript and modern frontend architecture.",
   photo: "/me.png",
   email: "owoeyeboba@gmail.com",
   github: "https://github.com/justbobaa",
