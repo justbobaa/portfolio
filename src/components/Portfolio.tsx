@@ -29,6 +29,15 @@ const projects: Project[] = [
   demo: "https://coinpulse-alpha.vercel.app",
   image: "/coinpulse.png",
 },
+  {
+  title: "Flightdeck",
+  description:
+    "An offline-first task board. Edits save to IndexedDB and show up instantly, then sync through a retry queue when you're back online. A simulated Airplane Mode and a merge conflict inspector let you see how clashing edits get resolved.",
+  tags: ["Nuxt", "Vue", "TypeScript", "Tailwind CSS", "IndexedDB"],
+  code: "https://github.com/justbobaa/offline-board",
+  demo: "https://offline-board-kappa.vercel.app/",
+  image: "/flightdeck.png",
+},
 ];
 
 export default function Portfolio() {
